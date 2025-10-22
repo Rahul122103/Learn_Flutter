@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:learn_flutter/icecream/model/icecream_view.dart';
 import 'package:learn_flutter/view/calculator_view.dart';
 
 class HomeView extends StatelessWidget {
@@ -6,10 +7,6 @@ class HomeView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: Colors.deepOrange,
-
-      body: SafeArea(child: CalculatorView()),
-    );
+    return Scaffold(body: SafeArea(child: IcecreamView()));
   }
 }

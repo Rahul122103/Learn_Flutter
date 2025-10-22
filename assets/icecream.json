@@ -1,0 +1,69 @@
+{
+  "icecreams": [
+    {
+      "flavor": "Chocolate",
+      "description": "Rich and creamy chocolate ice cream swirled with thick fudge ribbons.",
+      "toppings": ["Choco chips", "Brownie bits", "Whipped cream"],
+      "ingredients": [
+        { "name": "Milk", "quantity": "200ml" },
+        { "name": "Cocoa powder", "quantity": "2 tbsp" },
+        { "name": "Sugar", "quantity": "3 tbsp" },
+        { "name": "Fudge syrup", "quantity": "1 tbsp" }
+      ],
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1683575755175-ee135650246a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=387"
+    },
+    {
+      "flavor": "Strawberry Delight",
+      "description": "Fresh strawberry ice cream made with real fruit chunks.",
+      "toppings": ["Strawberry syrup", "Crushed almonds", "Waffle cone pieces"],
+      "ingredients": [
+        { "name": "Milk", "quantity": "180ml" },
+        { "name": "Strawberry puree", "quantity": "3 tbsp" },
+        { "name": "Sugar", "quantity": "2 tbsp" },
+        { "name": "Cream", "quantity": "50ml" }
+      ],
+      "price": 110,
+      "image": "https://images.unsplash.com/photo-1532678465554-94846274c297?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=387"
+    },
+    {
+      "flavor": "Vanilla",
+      "description": "Smooth and elegant vanilla ice cream infused with real vanilla beans.",
+      "toppings": ["Caramel drizzle", "Chopped nuts", "Cherry"],
+      "ingredients": [
+        { "name": "Milk", "quantity": "200ml" },
+        { "name": "Vanilla beans", "quantity": "1 pod" },
+        { "name": "Sugar", "quantity": "2 tbsp" },
+        { "name": "Cream", "quantity": "60ml" }
+      ],
+      "price": 100,
+      "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=444"
+    },
+    {
+      "flavor": "Mint chocolate chip",
+      "description": "A tropical mango ice cream bursting with natural flavor and sweetness.",
+      "toppings": ["Mango cubes", "Coconut flakes", "Honey drizzle"],
+      "ingredients": [
+        { "name": "Mango pulp", "quantity": "4 tbsp" },
+        { "name": "Milk", "quantity": "180ml" },
+        { "name": "Sugar", "quantity": "2 tbsp" },
+        { "name": "Cream", "quantity": "40ml" }
+      ],
+      "price": 115,
+      "image": "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=387"
+    },
+    {
+      "flavor": "pistachio",
+      "description": "Creamy vanilla base blended with crunchy chocolate cookie bits.",
+      "toppings": ["Crushed cookies", "Chocolate syrup", "Mini marshmallows"],
+      "ingredients": [
+        { "name": "Milk", "quantity": "200ml" },
+        { "name": "Cream", "quantity": "50ml" },
+        { "name": "Vanilla extract", "quantity": "1 tsp" },
+        { "name": "Chocolate cookies", "quantity": "3 pcs" }
+      ],
+      "price": 125,
+      "image": "https://images.unsplash.com/photo-1603736029103-dafad0eb0906?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=871"
+    }
+  ]
+}
