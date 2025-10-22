@@ -1,5 +1,3 @@
-import 'dart:convert';
-
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -24,7 +22,6 @@ class IcecreamView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Icecreams? selectedicecream;
     return Padding(
       padding: const EdgeInsets.all(16.0),
       child: Column(
@@ -54,7 +51,6 @@ class IcecreamView extends StatelessWidget {
                       );
                     } else if (snapshot.hasData) {
                       final icecreams = snapshot.data;
-                      selectedicecream = icecreams![0];
                       return Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -152,7 +148,7 @@ class IcecreamView extends StatelessWidget {
 
                               scrollDirection: Axis.horizontal,
 
-                              itemCount: icecreams.length,
+                              itemCount: icecreams!.length,
                             ),
                           ),
                           SizedBox(height: 20),
